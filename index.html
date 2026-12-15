@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de">
-<head>
+<head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TeamBoard</title>
@@ -190,6 +190,55 @@ aside{position:sticky;top:88px;height:calc(100vh - 112px);min-height:560px}
 .pdf-ico{width:40px;height:40px;border-radius:12px;background:#fee2e2;color:#b91c1c;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;flex-shrink:0}
 @media(max-width:640px){.plan{flex-wrap:wrap}.plan .btn{flex:1}}
 
+/* ---------- Nachrichten ---------- */
+.badge{background:var(--red);color:#fff;border-radius:99px;font-size:11px;font-weight:700;padding:1px 6px;margin-left:6px}
+.modal-card.msg-card{max-width:920px}
+.msg-card .m-head .logo{background:#dbeafe}
+.msg-wrap{flex:1;display:grid;grid-template-columns:250px 1fr;min-height:0}
+@media(max-width:700px){.msg-wrap{grid-template-columns:1fr;grid-template-rows:150px 1fr}.contacts{border-right:0!important;border-bottom:1px solid var(--line)}}
+.contacts{border-right:1px solid var(--line);overflow-y:auto;padding:8px}
+.contact{display:flex;align-items:center;gap:10px;width:100%;border:0;background:none;padding:10px;border-radius:14px;text-align:left;transition:.15s}
+.contact:hover{background:var(--soft)}
+.contact.sel{background:#eff6ff}
+.contact .avatar{background:#dbeafe;color:var(--blue);width:34px;height:34px;font-size:14px;flex-shrink:0}
+.contact .avatar i{border-color:#fff}
+.c-name{flex:1;min-width:0;font-weight:600;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.c-sub{display:block;font-weight:400;font-size:11px;color:var(--faint)}
+.thread{display:flex;flex-direction:column;min-height:0}
+.t-list{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:8px;background:#f8fafc}
+.bubble{max-width:75%;padding:9px 13px;border-radius:16px;font-size:14px;line-height:1.45;white-space:pre-wrap;overflow-wrap:anywhere;background:#fff;border:1px solid var(--line);align-self:flex-start}
+.bubble.me{align-self:flex-end;background:var(--blue);color:#fff;border-color:var(--blue)}
+.bubble small{display:block;font-size:11px;opacity:.7;margin-top:4px;text-align:right}
+.t-form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line);align-items:flex-end}
+.t-form textarea{flex:1;resize:none;border:1px solid var(--line);border-radius:14px;padding:10px 12px;outline:none}
+.t-form textarea:focus{border-color:var(--blue);box-shadow:0 0 0 4px #dbeafe}
+
+/* ---------- Code-Karte ---------- */
+.modal-card.map-card{max-width:1150px}
+.map-card .m-head .logo{background:#ede9fe}
+.map-wrap{flex:1;display:grid;grid-template-columns:310px 1fr;min-height:0}
+@media(max-width:760px){.map-wrap{grid-template-columns:1fr;grid-template-rows:200px 1fr}.map-files{border-right:0!important;border-bottom:1px solid var(--line)}}
+.map-files{border-right:1px solid var(--line);overflow-y:auto;padding:8px}
+.map-dir{font-size:11px;font-weight:700;color:var(--faint);letter-spacing:.03em;padding:10px 10px 4px;overflow-wrap:anywhere}
+.map-file{display:flex;justify-content:space-between;gap:8px;width:100%;border:0;background:none;padding:6px 10px;border-radius:10px;text-align:left;font-family:Consolas,"Cascadia Mono",monospace;font-size:13px}
+.map-file:hover{background:var(--soft)}
+.map-file.sel{background:#ede9fe;color:#6d28d9}
+.map-file .n{color:var(--faint);font-size:12px}
+.map-file mark{background:#fef08a;border-radius:3px}
+.map-detail{overflow-y:auto;padding:18px 22px}
+.map-sec{margin-bottom:18px}
+.map-sec h4{margin:0 0 8px;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.links{display:flex;flex-wrap:wrap;gap:6px}
+.link{border:1px solid var(--line);background:#fff;border-radius:99px;padding:3px 10px;font-family:Consolas,"Cascadia Mono",monospace;font-size:12px;transition:.15s}
+button.link:hover{border-color:#7c3aed;color:#7c3aed;background:#f5f3ff}
+.link.ext{color:var(--faint)}
+.fn{border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:8px;transition:.2s}
+.fn.flash{border-color:#7c3aed;box-shadow:0 0 0 4px #ede9fe}
+.fn-head{display:flex;justify-content:space-between;gap:8px;font-family:Consolas,"Cascadia Mono",monospace;font-size:14px;font-weight:600;overflow-wrap:anywhere}
+.fn-head .n{color:var(--faint);font-size:12px;font-weight:400;white-space:nowrap}
+.fn-doc{font-size:13px;color:var(--muted);margin:4px 0;line-height:1.45}
+.fn-row{font-size:12px;color:var(--faint);margin-top:6px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+
 .toast{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;font-size:13px;border-radius:99px;padding:9px 16px;box-shadow:0 8px 20px rgba(0,0,0,.25);z-index:60}
 .share{font-size:13px}
 </style>
@@ -225,6 +274,8 @@ aside{position:sticky;top:88px;height:calc(100vh - 112px);min-height:560px}
  <div class="user">
  <button class="tree-btn" id="treeBtn" title="Projektstruktur anzeigen">🌳 Projektstruktur</button>
  <button class="tree-btn" id="plansBtn" title="PDF-Pläne hochladen und herunterladen">📄 Pläne</button>
+ <button class="tree-btn" id="mapBtn" title="Dateien, Funktionen und ihre Beziehungen">🗺️ Code-Karte</button>
+ <button class="tree-btn" id="msgBtn" title="Nachrichten an einzelne Personen">✉️ Nachrichten<span class="badge hidden" id="msgBadge"></span></button>
  <button class="icon-btn share" id="shareBtn" title="Einladungslink kopieren">🔗 Link kopieren</button>
  <span class="chip">👤 <span id="userName"></span></span>
  <button class="icon-btn" id="logoutBtn" title="Abmelden">⎋</button>
@@ -352,6 +403,46 @@ aside{position:sticky;top:88px;height:calc(100vh - 112px);min-height:560px}
  </div>
 </div>
 
+<!-- ===================== NACHRICHTEN ===================== -->
+<div class="modal hidden" id="msgModal">
+ <div class="modal-card msg-card">
+ <div class="m-head">
+ <div class="m-title"><div class="logo">✉️</div><div><b id="msgTitle">Nachrichten</b><small id="msgSub">Wähle links eine Person aus</small></div></div>
+ <button class="icon-btn" id="msgClose" title="Schließen (Esc)" style="font-size:20px">✕</button>
+ </div>
+ <div class="msg-wrap">
+ <div class="contacts" id="contactList"></div>
+ <div class="thread">
+ <div class="t-list" id="threadList"><div class="empty">👈 Wähle links eine Person aus.</div></div>
+ <form class="t-form" id="msgForm">
+ <textarea id="msgInput" rows="2" maxlength="2000" placeholder="Nachricht schreiben… (Enter = senden, Umschalt+Enter = neue Zeile)" disabled></textarea>
+ <button class="btn small" id="msgSend" disabled>➤ Senden</button>
+ </form>
+ </div>
+ </div>
+ </div>
+</div>
+
+<!-- ===================== CODE-KARTE ===================== -->
+<div class="modal hidden" id="mapModal">
+ <div class="modal-card map-card">
+ <div class="m-head">
+ <div class="m-title"><div class="logo">🗺️</div><div><b>Code-Karte</b><small id="mapSource">Lade…</small></div></div>
+ <div style="display:flex;gap:4px">
+ <button class="icon-btn" id="mapReload" title="Neu laden" style="font-size:18px">⟳</button>
+ <button class="icon-btn" id="mapClose" title="Schließen (Esc)" style="font-size:20px">✕</button>
+ </div>
+ </div>
+ <div class="m-tools">
+ <input class="field grow" id="mapFilter" placeholder="🔍 Datei, Funktion oder Klasse suchen…" autocomplete="off">
+ </div>
+ <div class="map-wrap">
+ <div class="map-files" id="mapFiles"></div>
+ <div class="map-detail" id="mapDetail"></div>
+ </div>
+ </div>
+</div>
+
 <div class="toast hidden" id="toast"></div>
 
 <script>
@@ -404,7 +495,7 @@ const missingFn = err => /Could not find the function|does not exist/i.test(err.
 
 /* ---------- Login ---------- */
 function showLogin(msg){
- stopPolling();
+ stopPolling(); msgStop();
  $("app").classList.add("hidden"); $("login").classList.remove("hidden");
  $("nameInput").value = state.name; $("codeInput").value = state.code;
  $("codeWrap").classList.toggle("hidden", !!state.code && !msg);
@@ -431,7 +522,7 @@ $("loginForm").addEventListener("submit", async e => {
  } finally { $("loginBtn").disabled = false; }
 });
 
-$("logoutBtn").onclick = () => { $("plansModal").classList.add("hidden"); localStorage.removeItem("tb-name"); state.name = ""; showLogin(); };
+$("logoutBtn").onclick = () => { ["plansModal","msgModal","mapModal"].forEach(id => $(id).classList.add("hidden")); localStorage.removeItem("tb-name"); state.name = ""; showLogin(); };
 $("shareBtn").onclick = async () => {
  const link = location.href.split("#")[0] + "#code=" + encodeURIComponent(state.code);
  try { await navigator.clipboard.writeText(link); toast("Einladungslink kopiert – einfach an das Team schicken!"); }
@@ -445,7 +536,7 @@ function startApp(){
  $("hello").textContent = "Hallo " + state.name + ", was steht als Nächstes an?";
  $("showDone").checked = state.showDone;
  renderSwatches();
- refresh(); startPolling();
+ refresh(); startPolling(); msgStart();
 }
 function startPolling(){ stopPolling(); state.timer = setInterval(() => { if (!document.hidden) refresh(); }, POLL_MS); }
 function stopPolling(){ clearInterval(state.timer); state.timer = null; }
@@ -984,6 +1075,257 @@ $("planList").addEventListener("click", async e => {
  try { await rpc("tb_plan_delete", {p_code:state.code, p_id:id}); toast("Plan gelöscht"); await loadPlans(); }
  catch (err) { toast("Fehler: " + planErr(err)); }
  }
+});
+
+/* =====================================================================
+ NACHRICHTEN – private Nachrichten an einzelne Personen
+ ===================================================================== */
+const MSG_POLL_MS = 10000, THREAD_POLL_MS = 3000;
+const msgs = { overview:[], with:"", thread:[], lastThread:"", timer:null, tTimer:null, sending:false };
+const msgIsOpen = () => !$("msgModal").classList.contains("hidden");
+
+function msgErr(err){
+ const m = err.message || String(err);
+ if (missingFn(err)) return "Datenbank-Update fehlt: Bitte messages.sql im Supabase SQL Editor ausführen.";
+ if (m.includes("INVALID_CODE")) return "Der Teamcode ist ungültig.";
+ if (m.includes("NO_MEMBER")) return "Diese Person gibt es im TeamBoard nicht.";
+ return m;
+}
+
+async function loadMsgOverview(){
+ try {
+ msgs.overview = await rpc("tb_msg_overview", {p_code:state.code, p_name:state.name}) || [];
+ const unread = msgs.overview.reduce((s, o) => s + (o.unread || 0), 0);
+ $("msgBadge").textContent = unread > 99 ? "99+" : unread;
+ $("msgBadge").classList.toggle("hidden", !unread);
+ if (msgIsOpen()) renderContacts();
+ } catch (err) {
+ if (msgIsOpen()) $("contactList").innerHTML = `<div class="m-info warn">⚠️ ${esc(msgErr(err))}</div>`;
+ }
+}
+
+function renderContacts(){
+ const people = new Map();
+ (state.board?.members || []).forEach(m => { if (m.name !== state.name) people.set(m.name, {name:m.name, online:!!m.online}); });
+ msgs.overview.forEach(o => { if (o.other !== state.name && !people.has(o.other)) people.set(o.other, {name:o.other, online:false}); });
+ const ov = Object.fromEntries(msgs.overview.map(o => [o.other, o]));
+ const list = [...people.values()].sort((a, b) =>
+ String(ov[b.name]?.last_at || "").localeCompare(String(ov[a.name]?.last_at || "")) || a.name.localeCompare(b.name, "de"));
+ if (!list.length) { $("contactList").innerHTML = `<div class="empty">Noch keine anderen Teammitglieder.</div>`; return; }
+ $("contactList").innerHTML = list.map(c => {
+ const o = ov[c.name];
+ const sub = o ? fmt(o.last_at) : (c.online ? "online" : "noch keine Nachrichten");
+ return `<button type="button" class="contact ${c.name === msgs.with ? "sel" : ""}" data-contact="${esc(c.name)}">
+ <span class="avatar">${esc(c.name[0].toUpperCase())}<i class="${c.online ? "on" : ""}"></i></span>
+ <span class="c-name">${esc(c.name)}<span class="c-sub">${esc(sub)}</span></span>
+ ${o && o.unread ? `<span class="badge">${o.unread}</span>` : ""}
+ </button>`;
+ }).join("");
+}
+
+function renderThread(scroll){
+ const box = $("threadList");
+ box.innerHTML = msgs.thread.length ? msgs.thread.map(m => {
+ const me = m.sender === state.name;
+ return `<div class="bubble ${me ? "me" : ""}">${esc(m.text)}<small>${fmt(m.created_at)}${me && m.read_at ? " · gelesen ✓" : ""}</small></div>`;
+ }).join("") : `<div class="empty">Noch keine Nachrichten mit ${esc(msgs.with)}.<br>Schreib die erste! 👋</div>`;
+ if (scroll) box.scrollTop = box.scrollHeight;
+}
+
+async function loadThread(scroll){
+ const other = msgs.with; if (!other) return;
+ const hadUnread = msgs.overview.some(o => o.other === other && o.unread);
+ try {
+ const list = await rpc("tb_msg_thread", {p_code:state.code, p_name:state.name, p_other:other}) || [];
+ if (other !== msgs.with) return; // inzwischen andere Person gewählt
+ const json = JSON.stringify(list);
+ if (json !== msgs.lastThread || scroll) {
+ const nearBottom = $("threadList").scrollHeight - $("threadList").scrollTop - $("threadList").clientHeight < 80;
+ msgs.lastThread = json; msgs.thread = list;
+ renderThread(scroll || nearBottom);
+ }
+ if (hadUnread || list.some(m => m.sender === other && !m.read_at)) loadMsgOverview();
+ } catch (err) {
+ $("threadList").innerHTML = `<div class="m-info warn">⚠️ ${esc(msgErr(err))}</div>`;
+ }
+}
+
+function selectContact(name){
+ msgs.with = name; msgs.lastThread = ""; msgs.thread = [];
+ $("msgTitle").textContent = name;
+ $("msgSub").textContent = "Private Nachrichten · nur ihr beide seht sie";
+ $("msgInput").disabled = false; $("msgSend").disabled = false;
+ $("threadList").innerHTML = `<div class="empty">⏳ Lade Nachrichten…</div>`;
+ renderContacts(); loadThread(true);
+ $("msgInput").focus();
+}
+
+function msgStart(){
+ msgStop(); loadMsgOverview();
+ msgs.timer = setInterval(() => { if (!document.hidden) loadMsgOverview(); }, MSG_POLL_MS);
+}
+function msgStop(){
+ clearInterval(msgs.timer); clearInterval(msgs.tTimer); msgs.timer = msgs.tTimer = null;
+ msgs.with = ""; msgs.thread = []; msgs.lastThread = ""; msgs.overview = [];
+ $("msgBadge").classList.add("hidden");
+}
+
+function openMsgs(){
+ $("msgModal").classList.remove("hidden");
+ if (!msgs.with) {
+ $("msgTitle").textContent = "Nachrichten"; $("msgSub").textContent = "Wähle links eine Person aus";
+ $("msgInput").disabled = true; $("msgSend").disabled = true;
+ $("threadList").innerHTML = `<div class="empty">👈 Wähle links eine Person aus.</div>`;
+ }
+ renderContacts(); loadMsgOverview();
+ if (msgs.with) loadThread(true);
+ clearInterval(msgs.tTimer);
+ msgs.tTimer = setInterval(() => { if (!document.hidden && msgs.with) loadThread(false); }, THREAD_POLL_MS);
+}
+function closeMsgs(){ $("msgModal").classList.add("hidden"); clearInterval(msgs.tTimer); msgs.tTimer = null; }
+
+$("msgBtn").onclick = openMsgs;
+$("msgClose").onclick = closeMsgs;
+$("msgModal").addEventListener("mousedown", e => { if (e.target.id === "msgModal") closeMsgs(); });
+$("contactList").addEventListener("click", e => {
+ const el = e.target.closest("[data-contact]"); if (el) selectContact(el.dataset.contact);
+});
+
+$("msgForm").addEventListener("submit", async e => {
+ e.preventDefault();
+ const text = $("msgInput").value.trim();
+ if (!text || !msgs.with || msgs.sending) return;
+ msgs.sending = true; $("msgSend").disabled = true;
+ try {
+ await rpc("tb_msg_send", {p_code:state.code, p_name:state.name, p_to:msgs.with, p_text:text});
+ $("msgInput").value = "";
+ await loadThread(true); loadMsgOverview();
+ } catch (err) { toast("Fehler: " + msgErr(err)); }
+ finally { msgs.sending = false; $("msgSend").disabled = false; $("msgInput").focus(); }
+});
+$("msgInput").addEventListener("keydown", e => {
+ if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); $("msgForm").requestSubmit(); }
+});
+
+/* =====================================================================
+ CODE-KARTE – Dateien, Funktionen, Importe und Aufrufe
+ Die Daten schickt die GitHub Action "teamboard-codemap.yml" bei jedem Push.
+ ===================================================================== */
+const cmap = { files:{}, list:[], sel:"", usedBy:{}, calledBy:{} };
+const baseName = f => f.split("/").pop();
+const dirName = f => f.includes("/") ? f.slice(0, f.lastIndexOf("/")) : "(Hauptordner)";
+
+async function loadMap(){
+ $("mapSource").textContent = "Lade…";
+ $("mapFiles").innerHTML = `<div class="empty">⏳ Lade…</div>`; $("mapDetail").innerHTML = "";
+ try {
+ const r = await rpc("tb_codemap_get", {p_code:state.code});
+ if (!r || !r.data) {
+ $("mapSource").textContent = "Noch keine Daten";
+ $("mapFiles").innerHTML = "";
+ $("mapDetail").innerHTML = `<div class="m-info">👋 Noch keine Code-Karte vorhanden. Richte im CalorieSnap-Repo die GitHub Action <code>teamboard-codemap.yml</code> ein und starte sie einmal über <b>Actions → Run workflow</b>.</div>`;
+ return;
+ }
+ cmap.files = r.data.files || {};
+ cmap.list = Object.keys(cmap.files).sort((a, b) =>
+ dirName(a).localeCompare(dirName(b), "de") || baseName(a).localeCompare(baseName(b), "de"));
+ cmap.usedBy = {}; cmap.calledBy = {};
+ for (const [f, info] of Object.entries(cmap.files)) {
+ (info.imports || []).forEach(t => (cmap.usedBy[t] ||= []).push(f));
+ (info.functions || []).forEach(fn => (fn.calls || []).forEach(c =>
+ (cmap.calledBy[c.file + "::" + c.name] ||= []).push({file:f, name:fn.name})));
+ }
+ const nFn = cmap.list.reduce((s, f) => s + (cmap.files[f].functions || []).length, 0);
+ $("mapSource").textContent = `${cmap.list.length} Python-Dateien · ${nFn} Funktionen · Stand ${fmt(r.updated_at)}${r.commit ? " · " + r.commit : ""}`;
+ if (!cmap.files[cmap.sel]) cmap.sel = cmap.list[0] || "";
+ renderMapFiles(); renderMapDetail();
+ } catch (err) {
+ $("mapFiles").innerHTML = "";
+ $("mapSource").textContent = "Nicht eingerichtet";
+ $("mapDetail").innerHTML = `<div class="m-info warn">⚠️ ${missingFn(err) ? "Datenbank-Update fehlt: Bitte <code>codemap.sql</code> im Supabase SQL Editor ausführen." : esc(err.message)}</div>`;
+ }
+}
+
+function mapMatches(f, q){
+ if (!q) return true;
+ const info = cmap.files[f];
+ return f.toLowerCase().includes(q) ||
+ (info.functions || []).some(fn => fn.name.toLowerCase().includes(q)) ||
+ (info.classes || []).some(c => c.name.toLowerCase().includes(q));
+}
+
+function renderMapFiles(){
+ const q = $("mapFilter").value.trim().toLowerCase();
+ const list = cmap.list.filter(f => mapMatches(f, q));
+ if (!cmap.list.length) { $("mapFiles").innerHTML = ""; return; }
+ if (!list.length) { $("mapFiles").innerHTML = `<div class="empty">Keine Treffer für „${esc(q)}“</div>`; return; }
+ let html = "", last = null;
+ for (const f of list) {
+ const d = dirName(f);
+ if (d !== last) { html += `<div class="map-dir">📁 ${esc(d)}</div>`; last = d; }
+ html += `<button type="button" class="map-file ${f === cmap.sel ? "sel" : ""}" data-file="${esc(f)}" title="${esc(f)}">
+ <span>🐍 ${hl(baseName(f), q)}</span><span class="n">${(cmap.files[f].functions || []).length}</span></button>`;
+ }
+ $("mapFiles").innerHTML = html;
+}
+
+const fileLink = f => cmap.files[f]
+ ? `<button type="button" class="link" data-file="${esc(f)}">${esc(f)}</button>`
+ : `<span class="link ext">${esc(f)}</span>`;
+const fnLink = (f, name) => cmap.files[f]
+ ? `<button type="button" class="link" data-file="${esc(f)}" data-fn="${esc(name)}">${esc(f === cmap.sel ? name : baseName(f) + " → " + name)}</button>`
+ : `<span class="link ext">${esc(name)}</span>`;
+const sec = (title, body) => `<div class="map-sec"><h4>${title}</h4>${body}</div>`;
+const none = t => `<span class="fn-doc">${t}</span>`;
+
+function renderMapDetail(focusFn){
+ const f = cmap.sel, info = cmap.files[f];
+ if (!info) { $("mapDetail").innerHTML = `<div class="empty">👈 Wähle links eine Datei aus.</div>`; return; }
+ const imps = info.imports || [];
+ const used = [...new Set(cmap.usedBy[f] || [])].sort();
+ const classes = info.classes || [], fns = info.functions || [];
+ let h = `<h3 style="margin:0 0 4px;font-family:Consolas,monospace;font-size:18px;overflow-wrap:anywhere">🐍 ${esc(f)}</h3>`;
+ if (info.doc) h += `<div class="fn-doc">${esc(info.doc)}</div>`;
+ if (info.error) h += `<div class="m-info warn">⚠️ Datei konnte nicht analysiert werden: ${esc(info.error)}</div>`;
+ h += `<div style="height:12px"></div>`;
+ h += sec(`⬆ Importiert (${imps.length})`, imps.length ? `<div class="links">${imps.map(fileLink).join("")}</div>` : none("Keine anderen Projektdateien"));
+ h += sec(`⬇ Wird benutzt von (${used.length})`, used.length ? `<div class="links">${used.map(fileLink).join("")}</div>` : none("Keine andere Datei importiert diese Datei"));
+ if (classes.length) h += sec(`🧩 Klassen (${classes.length})`, classes.map(c => `
+ <div class="fn"><div class="fn-head"><span>class ${esc(c.name)}</span><span class="n">Zeile ${c.line}</span></div>
+ ${c.doc ? `<div class="fn-doc">${esc(c.doc)}</div>` : ""}
+ ${(c.methods || []).length ? `<div class="fn-row">Methoden: ${c.methods.map(m => fnLink(f, c.name + "." + m)).join("")}</div>` : ""}
+ </div>`).join(""));
+ h += sec(`⚙️ Funktionen (${fns.length})`, fns.length ? fns.map(fn => {
+ const by = cmap.calledBy[f + "::" + fn.name] || [];
+ return `<div class="fn" data-name="${esc(fn.name)}">
+ <div class="fn-head"><span>${esc(fn.name)}()</span><span class="n">Zeile ${fn.line}</span></div>
+ ${fn.doc ? `<div class="fn-doc">${esc(fn.doc)}</div>` : ""}
+ <div class="fn-row">→ ruft auf: ${(fn.calls || []).length ? fn.calls.map(c => fnLink(c.file, c.name)).join("") : "–"}</div>
+ <div class="fn-row">← wird aufgerufen von: ${by.length ? by.map(c => fnLink(c.file, c.name)).join("") : "–"}</div>
+ </div>`;
+ }).join("") : none("Keine Funktionen"));
+ $("mapDetail").innerHTML = h;
+ const target = focusFn && [...$("mapDetail").querySelectorAll(".fn")].find(x => x.dataset.name === focusFn);
+ if (target) { target.scrollIntoView({block:"center"}); target.classList.add("flash"); setTimeout(() => target.classList.remove("flash"), 1500); }
+ else $("mapDetail").scrollTop = 0;
+}
+
+function openMap(){ $("mapModal").classList.remove("hidden"); loadMap(); }
+function closeMap(){ $("mapModal").classList.add("hidden"); }
+$("mapBtn").onclick = openMap;
+$("mapClose").onclick = closeMap;
+$("mapReload").onclick = loadMap;
+$("mapModal").addEventListener("mousedown", e => { if (e.target.id === "mapModal") closeMap(); });
+$("mapFilter").addEventListener("input", renderMapFiles);
+$("mapModal").addEventListener("click", e => {
+ const el = e.target.closest("[data-file]"); if (!el) return;
+ cmap.sel = el.dataset.file; renderMapFiles(); renderMapDetail(el.dataset.fn || "");
+});
+
+document.addEventListener("keydown", e => {
+ if (e.key !== "Escape") return;
+ if (!$("msgModal").classList.contains("hidden")) closeMsgs();
+ if (!$("mapModal").classList.contains("hidden")) closeMap();
 });
 
 /* ---------- Start ---------- */
